@@ -1,0 +1,15 @@
+# Compiled executable
+parking.exe
+parking
+*.o
+
+# Saved parking data
+parking.dat
+
+# Local viva guide (keep off GitHub)
+VIVA_GUIDE.md
+
+# Sample report and draft report files
+Sample_Mini_Project_Report.docx
+*.docx
+*.pdf
